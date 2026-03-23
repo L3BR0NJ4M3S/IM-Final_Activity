@@ -1,0 +1,220 @@
+
+body{
+    background-color: white;
+}
+
+.input-form{
+    background-color: black;
+    padding:1em;
+    width: 30%;
+    margin: 2em auto;
+    border-radius:10px; 
+    box-shadow: 5px 5px 0px 1px #00000067;
+}
+.register{
+    width:30%;
+}
+
+.title{
+    color:white;
+}
+input{
+    display: block;
+    width: 97%;
+    margin: .5em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+    border-radius: 5px;
+}
+
+label{
+    font-size: .9em;
+    font-weight: bold;
+    font-family: Calibri;
+    color: white;
+}
+
+
+input[type='submit']{
+    background-color: white;
+    color: black;
+    border: none;
+}
+
+input[type='submit']:hover{
+    background-color: grey;
+}
+
+.navbar{
+    width: 100%;
+    background-color: black;
+}
+
+.left-link{
+    display:inline-block;
+    width: 65%;
+    margin: 0px;
+    margin-left: 10%;
+}
+
+.left-link li{
+    display:inline-block;
+    padding:1em .5em;
+}
+
+.left-link a{
+    text-decoration: none;
+    color: white;
+    font-family: 'calibri';
+    padding:.5em .3em; 
+}
+
+.left-link a :hover{
+    background-color: transparent;
+    border-radius: 10px;
+}
+
+.left-link a:active{
+    background-color: grey;
+}
+
+#logo{
+        background-image: url('whe.webp');
+    background-size: 300%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+.right-link{
+    display: inline-block;
+    width: 20%;
+    margin-left: auto;
+}
+
+.right-link li{
+    display:inline-block;
+    padding:1em .5em;
+    border-radius: 11px;
+}
+
+.right-link a{
+    text-decoration: none;
+    color: white;
+    font-family: 'calibri';
+    padding:.5em .3em; 
+}
+
+.right-link a :hover{
+    background-color: grey;
+    border-radius: 10px;
+}
+
+.right-link a:active{
+    background-color: grey;
+}
+
+.title{
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    font-family: cursive;
+    
+}
+.alert{
+    color: red;
+    text-align: center;
+}
+
+.alert{
+    color:#ff4444;
+    text-align: center;
+}
+
+.container{
+    background:black;
+    min-height: 40vh;
+    position: relative;
+    border-radius: 10px;
+    width: 80%;
+    margin: 1em auto;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 1px grey;
+    border:solid 4px grey;
+}
+
+.banner{
+    background-image: url('arnights.png');
+    background-size: cover;
+    background-position: center;
+    height: 20vh;
+}
+
+.pro-pic{
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    background-color:grey;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px 0px #00002255;
+    background-image: url('W.jpg');
+    background-size: 100%;
+}
+
+.banner-name{
+    font-size: 2em;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 15vh;
+    left: 35vh;
+}
+
+.post-container{
+    width: 80%;
+    margin: 2em auto;
+    margin-top: 5vh;
+}
+
+
+#post-form{
+    width: 80%;
+    margin: 0px auto;
+}
+
+
+#post-text{
+    width:90%;
+    display:block;
+    margin:.5em auto;
+    box-sizing:border-box;
+    resize:none;
+    border-radius:15px;
+    padding:2em;
+    height:8em;
+}
+.post{
+    width:95%;
+    margin:1em auto;
+    background-color:white;
+    padding:1em;
+    border: solid 2px white;
+    border-radius:15px;
+    box-shadow:2px 2px 8px grey;
+    text-shadow:2px 2px 8px grey;
+}
+.account-name{
+    
+    font-weight:bold;
+}
+.post-text{
+    padding:1em;
+}
+
+
+
+
+
